@@ -183,6 +183,15 @@ I then opened the Jupyter notebook dropping the xml of my theme piece and the in
 <img width="678" height="398" alt="Screenshot 2026-12-07 221046" src="https://github.com/user-attachments/assets/6475181d-6c43-42b9-bbe5-4dd7f574321a" />
 Finally, this allowed me to start working within the intended Jupyter notebook:
 <img width="674" height="350" alt="Screenshot 2026-12-07 221108" src="https://github.com/user-attachments/assets/296e84ff-6ab2-4076-9dac-db56676ebca4" />
+
+Going through the notebook, I learned to create a histogram, scatter plot, and piano roll of pitches within my xml file:
+
+<img width="853" height="525" alt="Screenshot 2026-12-07 231612" src="https://github.com/user-attachments/assets/44339ae1-e2b1-4b14-8521-e123319a226c" />
+<img width="546" height="546" alt="Screenshot 2026-12-07 231752" src="https://github.com/user-attachments/assets/053353bb-218d-4c1b-aedb-b00b1ebccec3" />
+<img width="569" height="543" alt="Screenshot 2026-12-07 231706" src="https://github.com/user-attachments/assets/da5e8b82-6715-4f99-aa33-031cc3f180ed" />
+
+The piano roll and scatter plot of pitches allowed me to see the piece quantitively, as each pitch as treated as the same variable as the last, therefore making it easier to decipher sharp and flat pitches in particular, as they usually have their own sign. The histogram allowed me to see that the range of the transcription may have been smaller than realised, as the graph only depicts a change between two octaves. 
+
 </details>
 
 <details>
