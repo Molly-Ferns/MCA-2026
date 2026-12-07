@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead xml:id="m1e3c122">
+      <fileDesc xml:id="fg5dvhm">
+         <titleStmt xml:id="th0kcxu">
+            <title>Eleanor Rigby</title>
+            <respStmt>
+               <persName role="composer">John Lennon, Paul McCartney</persName>
+            </respStmt>
+            <respStmt>
+               <persName role="lyricist">John Lennon, Paul McCartney</persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt xml:id="pd2z4sx">
+            <date isodate="2026-12-06" type="encoding-date">2026-12-06</date>
+              <publisher>Sony Music</publisher>
+             <date>1966</date>
+         </pubStmt>
+      </fileDesc>
+      <encodingDesc xml:id="ecrpmkt">
+         <appInfo xml:id="aq5x7oj">
+            <application xml:id="auj3r1" isodate="2026-12-06T12:06:48" version="6.4.1-fbe8f46">
+               <name xml:id="nbhc4pt">Verovio</name>
+               <p xml:id="p1tktkb3">Transcoded from MusicXML</p>
+            </application>
+         </appInfo>
+      </encodingDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv xml:id="vkxcpv0">
+            <score xml:id="w1lldaq2">
+               <scoreDef xml:id="x151535t">
+                  <pgHead xml:id="c18vwvsz" func="first">
+                     <rend xml:id="a1o9psj1" halign="center" valign="top">Eleanor Rigby</rend>
+                     <rend xml:id="duduqmq" halign="right" valign="bottom">The Beatles</rend>
+                  </pgHead>
+                  <staffGrp xml:id="k1yatoom">
+                     <staffGrp xml:id="P1" bar.thru="true">
+                        <grpSym xml:id="h1gpp096" symbol="brace" />
+                        <instrDef xml:id="l10sschd" midi.channel="0" midi.instrnum="0" midi.volume="78%" />
+                        <staffDef xml:id="nbrbi9j" n="1" lines="5" ppq="4">
+                           <clef xml:id="u66mkp0" shape="G" line="2" />
+                           <keySig xml:id="v12a5li" sig="4s" />
+                           <meterSig xml:id="w1ojjuz3" count="4" unit="4" />
+                        </staffDef>
+                        <staffDef xml:id="xb41r27" n="2" lines="5" ppq="4">
+                           <clef xml:id="ejtrrly" shape="F" line="4" />
+                           <keySig xml:id="f1e2hmev" sig="4s" />
+                           <meterSig xml:id="gid91m5" count="4" unit="4" />
+                        </staffDef>
+                     </staffGrp>
+                  </staffGrp>
+               </scoreDef>
+               <section xml:id="yoauhbu">
+                  <expansion plist="#q1giduus" xml:id="r1r8k8z2" />
+                  <pb xml:id="z9eosk8" />
+                  <section xml:id="q1giduus">
+                     <measure xml:id="i1hkq5ae" n="1">
+                        <staff xml:id="rzmlwz3" n="1">
+                           <layer xml:id="txntt5f" n="1">
+                              <mRest xml:id="udja6tp" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s184vn1n" n="2">
+                           <layer xml:id="v1cjs9j3" n="5">
+                              <note xml:id="w13zqp3e" dur.ppq="8" dur="2" oct="3" pname="c" stem.dir="up" accid.ges="s" />
+                              <beam xml:id="y1b7mxu4">
+                                 <note xml:id="zcbjw5i" dur.ppq="2" dur="8" oct="3" pname="c" stem.dir="down" accid.ges="s" />
+                                 <note xml:id="b8bpze6" dur.ppq="2" dur="8" oct="3" pname="d" stem.dir="down" accid.ges="s" />
+                                 <note xml:id="d1at30hh" dur.ppq="2" dur="8" oct="3" pname="e" stem.dir="down" />
+                                 <note xml:id="e1brjmna" dur.ppq="2" dur="8" oct="3" pname="f" stem.dir="down" accid.ges="s" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <tie xml:id="g1h13un2" startid="#e1brjmna" endid="#v1jdnqhd" />
+                     </measure>
+                     <measure xml:id="h14617cu" n="2">
+                        <staff xml:id="qyhw77f" n="1">
+                           <layer xml:id="s1st1jsb" n="1">
+                              <mRest xml:id="t1el0p4f" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="r1lrcgeu" n="2">
+                           <layer xml:id="u1md8paa" n="5">
+                              <note xml:id="v1jdnqhd" dur.ppq="2" dur="8" oct="3" pname="f" stem.dir="down" accid.ges="s" />
+                              <note xml:id="x1vc6ofs" dur.ppq="4" dur="4" oct="3" pname="e" stem.dir="down" />
+                              <note xml:id="y1wc3cm7" dur.ppq="2" dur="8" oct="3" pname="d" stem.dir="down" accid.ges="s" />
+                              <note xml:id="b2wd4nc" dur.ppq="2" dur="8" oct="3" pname="d" stem.dir="down" accid.ges="s" />
+                              <note xml:id="d1o0b871" dur.ppq="4" dur="4" oct="3" pname="c" stem.dir="up" accid.ges="s" />
+                              <note xml:id="f1z0fb3g" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <tie xml:id="a1t90v0j" startid="#y1wc3cm7" endid="#b2wd4nc" />
+                        <tie xml:id="h18td7rz" startid="#f1z0fb3g" endid="#x1am2inq" />
+                     </measure>
+                     <measure xml:id="i1yine76" n="3">
+                        <staff xml:id="r2sg0le" n="1">
+                           <layer xml:id="t131u4bb" n="1">
+                              <mRest xml:id="u11go159" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s1kxuhl8" n="2">
+                           <layer xml:id="vp6t2po" n="5">
+                              <beam xml:id="w1b1nihh">
+                                 <note xml:id="x1am2inq" dur.ppq="1" dur="16" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="z5nhtne" dur.ppq="1" dur="16" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                              </beam>
+                              <note xml:id="b7czv7h" dots="1" dur.ppq="6" dur="4" oct="2" pname="e" stem.dir="up" />
+                              <note xml:id="d9d0g59" dur.ppq="8" dur="2" oct="2" pname="e" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <tie xml:id="c1b95pmq" startid="#b7czv7h" endid="#d9d0g59" />
+                        <tie xml:id="e1cuas5h" startid="#d9d0g59" endid="#twczugj" />
+                     </measure>
+                     <measure xml:id="fs71f10" n="4">
+                        <staff xml:id="o16hilmv" n="1">
+                           <layer xml:id="q1kj95u1" n="1">
+                              <mRest xml:id="rt6wi4l" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="p16w4yjt" n="2">
+                           <layer xml:id="sqvuzgy" n="5">
+                              <note xml:id="twczugj" dur.ppq="4" dur="4" oct="2" pname="e" stem.dir="up" />
+                              <rest xml:id="u59jrkh" dur.ppq="4" dur="4" />
+                              <rest xml:id="vph589m" dur.ppq="8" dur="2" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="w1x1jj3e" n="5">
+                        <staff xml:id="f1wj3d0l" n="1">
+                           <layer xml:id="h1uyqvbq" n="1">
+                              <mRest xml:id="ipqpn1r" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="g14rj1vx" n="2">
+                           <layer xml:id="j1dknyi" n="5">
+                              <note xml:id="k1vjuyh7" dur.ppq="8" dur="2" oct="3" pname="c" stem.dir="up" accid.ges="s" />
+                              <beam xml:id="mu22vw5">
+                                 <note xml:id="nwcfmhd" dur.ppq="2" dur="8" oct="3" pname="c" stem.dir="down" accid.ges="s" />
+                                 <note xml:id="p1nqa9py" dur.ppq="2" dur="8" oct="3" pname="d" stem.dir="down" accid.ges="s" />
+                                 <note xml:id="r1xpjbnd" dur.ppq="2" dur="8" oct="3" pname="e" stem.dir="down" />
+                                 <note xml:id="s76nons" dur.ppq="2" dur="8" oct="3" pname="f" stem.dir="down" accid.ges="s" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <tie xml:id="uhxtqsr" startid="#s76nons" endid="#kgfq1p7" />
+                     </measure>
+                     <sb xml:id="g40ev03" />
+                     <measure xml:id="v1ti7fh1" n="6">
+                        <staff xml:id="e53pmfr" n="1">
+                           <layer xml:id="h1uvs37f" n="1">
+                              <mRest xml:id="ix9k3r" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="f1eiixgv" n="2">
+                           <layer xml:id="jhxdorh" n="5">
+                              <note xml:id="kgfq1p7" dur.ppq="2" dur="8" oct="3" pname="f" stem.dir="down" accid.ges="s" />
+                              <note xml:id="m49ii3o" dur.ppq="4" dur="4" oct="3" pname="e" stem.dir="down" />
+                              <note xml:id="niipum5" dur.ppq="2" dur="8" oct="3" pname="d" stem.dir="down" accid.ges="s" />
+                              <note xml:id="q1n6d44j" dur.ppq="2" dur="8" oct="3" pname="d" stem.dir="down" accid.ges="s" />
+                              <note xml:id="s12c7skp" dur.ppq="4" dur="4" oct="3" pname="c" stem.dir="up" accid.ges="s" />
+                              <note xml:id="u12bvysq" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <tie xml:id="pm3wpzw" startid="#niipum5" endid="#q1n6d44j" />
+                        <tie xml:id="wsmqnt6" startid="#u12bvysq" endid="#mqcbzf0" />
+                     </measure>
+                     <measure xml:id="xr3x4i0" n="7">
+                        <staff xml:id="g1yzjsfw" n="1">
+                           <layer xml:id="i1d72b5c" n="1">
+                              <mRest xml:id="jshm4co" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="h5pausk" n="2">
+                           <layer xml:id="kpk0fmg" n="5">
+                              <beam xml:id="lgln4j2">
+                                 <note xml:id="mqcbzf0" dur.ppq="1" dur="16" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="o15zjeg9" dur.ppq="1" dur="16" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                              </beam>
+                              <note xml:id="q17oq1zq" dots="1" dur.ppq="6" dur="4" oct="2" pname="e" stem.dir="up" />
+                              <note xml:id="s15rmps1" dur.ppq="8" dur="2" oct="2" pname="e" stem.dir="up" />
+                           </layer>
+                        </staff>
+                        <tie xml:id="rs97m0w" startid="#q17oq1zq" endid="#s15rmps1" />
+                        <tie xml:id="ts0ev8z" startid="#s15rmps1" endid="#iagddsn" />
+                     </measure>
+                     <measure xml:id="u1ql7enc" n="8">
+                        <staff xml:id="dndnsr9" n="1">
+                           <layer xml:id="ff9vp3" n="1">
+                              <mRest xml:id="g4x43sk" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="eg2cchq" n="2">
+                           <layer xml:id="htwj02u" n="5">
+                              <note xml:id="iagddsn" dur.ppq="4" dur="4" oct="2" pname="e" stem.dir="up" />
+                              <rest xml:id="j1lhmgs" dur.ppq="4" dur="4" />
+                              <rest xml:id="kht1o08" dur.ppq="8" dur="2" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="l7v2e52" n="9">
+                        <staff xml:id="uqxt27l" n="1">
+                           <layer xml:id="w6gsx8n" n="1">
+                              <mRest xml:id="xt6ho0g" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="v17e89i0" n="2">
+                           <layer xml:id="y1w7gs6y" n="5">
+                              <beam xml:id="z99e2y3">
+                                 <note xml:id="aji0m1c" dur.ppq="2" dur="8" oct="2" pname="e" stem.dir="up" />
+                                 <note xml:id="bqrs8yh" dur.ppq="2" dur="8" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="dgnmcxg" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="f1175rxu" dur.ppq="2" dur="8" oct="2" pname="e" stem.dir="up" />
+                              </beam>
+                              <note xml:id="hpinek3" dur.ppq="2" dur="8" oct="2" pname="e" stem.dir="up" />
+                              <note xml:id="i1vxohvu" dots="1" dur.ppq="6" dur="4" oct="2" pname="c" stem.dir="up" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <tie xml:id="g9plkj7" startid="#f1175rxu" endid="#hpinek3" />
+                     </measure>
+                     <measure xml:id="k1354rfa" n="10">
+                        <staff xml:id="t1e5i48g" n="1">
+                           <layer xml:id="v138pcn7" n="1">
+                              <mRest xml:id="w13wb1bk" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="u1sjfykt" n="2">
+                           <layer xml:id="xiqr0an" n="5">
+                              <beam xml:id="y1rtbnih">
+                                 <note xml:id="zfnwih0" dur.ppq="2" dur="8" oct="2" pname="e" stem.dir="up" />
+                                 <note xml:id="amust59" dur.ppq="2" dur="8" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="c11066ur" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="e11428wg" dur.ppq="2" dur="8" oct="2" pname="b" stem.dir="up" />
+                              </beam>
+                              <beam xml:id="gqqosdf">
+                                 <note xml:id="h1g38ioa" dur.ppq="2" dur="8" oct="2" pname="b" stem.dir="up" />
+                                 <note xml:id="ipdatdz" dur.ppq="2" dur="8" oct="2" pname="a" stem.dir="up">
+                                    <accid xml:id="j1191xse" accid="s" />
+                                 </note>
+                                 <note xml:id="kiow9x9" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="m1gubzk2" dur.ppq="2" dur="8" oct="2" pname="a" stem.dir="up" accid.ges="s" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <tie xml:id="f1ejduzv" startid="#e11428wg" endid="#h1g38ioa" />
+                        <tie xml:id="ojunped" startid="#m1gubzk2" endid="#fcq8iy" />
+                     </measure>
+                     <sb xml:id="a15x1s89" />
+                     <measure xml:id="p5qgjck" n="11">
+                        <staff xml:id="y1mk5x36" n="1">
+                           <layer xml:id="b1abeyyn" n="1">
+                              <mRest xml:id="c63yybf" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="znw30dy" n="2">
+                           <layer xml:id="d1len3sj" n="5">
+                              <beam xml:id="emmztw7">
+                                 <note xml:id="fcq8iy" dur.ppq="2" dur="8" oct="2" pname="a" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="hw42l8q" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="jzuq8sl" dur.ppq="2" dur="8" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="l1up5pkg" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                              </beam>
+                              <beam xml:id="o2yro4l">
+                                 <note xml:id="pysbwot" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="r23xkxd" dur.ppq="2" dur="8" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="t9ltrb7" dur.ppq="2" dur="8" oct="2" pname="e" stem.dir="up" />
+                                 <note xml:id="u1noy65k" dur.ppq="2" dur="8" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                              </beam>
+                           </layer>
+                        </staff>
+                        <tie xml:id="nh67whl" startid="#l1up5pkg" endid="#pysbwot" />
+                        <tie xml:id="wo8dq3u" startid="#u1noy65k" endid="#l1g8dtw8" />
+                     </measure>
+                     <measure xml:id="x11w2ikg" n="12">
+                        <staff xml:id="g18dhjmr" n="1">
+                           <layer xml:id="i18nub6t" n="1">
+                              <mRest xml:id="joxrd6y" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="h1d047t5" n="2">
+                           <layer xml:id="k1e817oc" n="5">
+                              <note xml:id="l1g8dtw8" dur.ppq="8" dur="2" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                              <rest xml:id="n1skgpgo" dur.ppq="8" dur="2" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="o11fo5z2" n="13">
+                        <staff xml:id="xvm5goe" n="1">
+                           <layer xml:id="z1wrw73y" n="1">
+                              <mRest xml:id="a1i7lmy" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="y1e558f3" n="2">
+                           <layer xml:id="b1n649lu" n="5">
+                              <beam xml:id="c19550fu">
+                                 <note xml:id="dgasi9q" dur.ppq="2" dur="8" oct="2" pname="e" stem.dir="up" />
+                                 <note xml:id="e4lusjp" dur.ppq="2" dur="8" oct="2" pname="f" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="gj276v1" dur.ppq="2" dur="8" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                                 <note xml:id="jrttta8" dur.ppq="2" dur="8" oct="2" pname="a" stem.dir="up" />
+                              </beam>
+                              <note xml:id="l5n0oue" dur.ppq="2" dur="8" oct="2" pname="a" stem.dir="up" />
+                              <rest xml:id="m107mjtc" dur.ppq="2" dur="8" />
+                              <note xml:id="n8zyc0n" dur.ppq="4" dur="4" oct="2" pname="g" stem.dir="up" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="iv30jvh" startid="#gj276v1" endid="#n8zyc0n" />
+                        <tie xml:id="ksq5hb3" startid="#jrttta8" endid="#l5n0oue" />
+                     </measure>
+                     <measure xml:id="pdozahg" n="14">
+                        <staff xml:id="yujru45" n="1">
+                           <layer xml:id="a17h2364" n="1">
+                              <mRest xml:id="b11v057i" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="zpsrvfy" n="2">
+                           <layer xml:id="c1ximbxj" n="5">
+                              <mRest xml:id="d14de7t" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="e1rwv3hg" n="15">
+                        <staff xml:id="n1pi925p" n="1">
+                           <layer xml:id="p1t3xs9r" n="1">
+                              <mRest xml:id="q1inyo0c" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="oay8hn5" n="2">
+                           <layer xml:id="rcc6i2v" n="5">
+                              <mRest xml:id="s1qkavbu" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="tulnwev" n="16">
+                        <staff xml:id="c125lnwi" n="1">
+                           <layer xml:id="eiow7gl" n="1">
+                              <mRest xml:id="f7ov26u" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="dkzh5q5" n="2">
+                           <layer xml:id="gyk48b8" n="5">
+                              <mRest xml:id="hfshz58" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="inuli5g" n="17">
+                        <staff xml:id="ruw3q65" n="1">
+                           <layer xml:id="t1mqry8y" n="1">
+                              <mRest xml:id="u1q5v2jv" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="siv27xo" n="2">
+                           <layer xml:id="v59fhx1" n="5">
+                              <mRest xml:id="w1aver4a" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <sb xml:id="i5p1qky" />
+                     <measure xml:id="x12fb85s" n="18">
+                        <staff xml:id="g1um0xn7" n="1">
+                           <layer xml:id="j7gyn4e" n="1">
+                              <mRest xml:id="kcpb8x" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="hkn6xfp" n="2">
+                           <layer xml:id="l3z35hc" n="5">
+                              <mRest xml:id="m1czfog5" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="n3d43t9" n="19">
+                        <staff xml:id="w16t8cxp" n="1">
+                           <layer xml:id="y1na6gul" n="1">
+                              <mRest xml:id="zhm3mq0" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="x14v5jcq" n="2">
+                           <layer xml:id="ak6g58e" n="5">
+                              <mRest xml:id="b1vz4vh4" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="c14vrqm2" n="20">
+                        <staff xml:id="l2ltgtv" n="1">
+                           <layer xml:id="n1wfmlps" n="1">
+                              <mRest xml:id="o36erk7" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="mxjyvyl" n="2">
+                           <layer xml:id="pyvpvwn" n="5">
+                              <mRest xml:id="q67511c" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="rel7f6j" n="21">
+                        <staff xml:id="a7325ea" n="1">
+                           <layer xml:id="c4hk8g9" n="1">
+                              <mRest xml:id="dthdkfr" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="bwtvc80" n="2">
+                           <layer xml:id="e1plozzg" n="5">
+                              <mRest xml:id="f1707lax" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="g1540oq8" n="22">
+                        <staff xml:id="p1h9o35t" n="1">
+                           <layer xml:id="r1gopjey" n="1">
+                              <mRest xml:id="stp17o1" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="q4n4uej" n="2">
+                           <layer xml:id="t1cq0dgh" n="5">
+                              <mRest xml:id="uzv3so6" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="v1km5xke" n="23">
+                        <staff xml:id="e1rdnnfp" n="1">
+                           <layer xml:id="g4d3y1t" n="1">
+                              <mRest xml:id="h17oomd7" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="fiu5auo" n="2">
+                           <layer xml:id="ilie41r" n="5">
+                              <mRest xml:id="jv97pho" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="kgugae3" n="24">
+                        <staff xml:id="t16nhxet" n="1">
+                           <layer xml:id="vtfow40" n="1">
+                              <mRest xml:id="w1rb7yqs" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="u8cisil" n="2">
+                           <layer xml:id="xhcb1sf" n="5">
+                              <mRest xml:id="y1f8ye5b" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="z1xexjxc" n="25">
+                        <staff xml:id="i1g1km2z" n="1">
+                           <layer xml:id="k10upd84" n="1">
+                              <mRest xml:id="lkq8fnp" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="jmlcm8v" n="2">
+                           <layer xml:id="m1alci9q" n="5">
+                              <mRest xml:id="nfjd2ai" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="o1xp63ry" n="26">
+                        <staff xml:id="xnhn47r" n="1">
+                           <layer xml:id="z1scjkh6" n="1">
+                              <mRest xml:id="a8tjs99" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="yjh1m9z" n="2">
+                           <layer xml:id="b1f2cgy0" n="5">
+                              <mRest xml:id="c1mq6ee8" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <sb xml:id="o1cr20wq" />
+                     <measure xml:id="d1rfr14p" n="27">
+                        <staff xml:id="mi7y5b5" n="1">
+                           <layer xml:id="p1c3s1ll" n="1">
+                              <mRest xml:id="qnj002y" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="n149qwhj" n="2">
+                           <layer xml:id="r59888d" n="5">
+                              <mRest xml:id="sgnpbbu" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="t1rvd177" n="28">
+                        <staff xml:id="cxfw3be" n="1">
+                           <layer xml:id="ed04nc1" n="1">
+                              <mRest xml:id="f8axs6x" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="d1c90bxn" n="2">
+                           <layer xml:id="g14io51n" n="5">
+                              <mRest xml:id="hlrexz4" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="it5j7eb" n="29">
+                        <staff xml:id="rb3i9au" n="1">
+                           <layer xml:id="tgywgbh" n="1">
+                              <mRest xml:id="ut1gjln" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s46kldo" n="2">
+                           <layer xml:id="v1h6azwv" n="5">
+                              <mRest xml:id="womaatj" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="x116r8ou" n="30">
+                        <staff xml:id="gq4pz7" n="1">
+                           <layer xml:id="i13fvkc5" n="1">
+                              <mRest xml:id="j1hsmjhf" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="hz3q6px" n="2">
+                           <layer xml:id="k15d4m6s" n="5">
+                              <mRest xml:id="l1d04iqs" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="m1jnj1ij" n="31">
+                        <staff xml:id="v1lhpjdb" n="1">
+                           <layer xml:id="x12mrar3" n="1">
+                              <mRest xml:id="y1wehjvh" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="w6wqfmy" n="2">
+                           <layer xml:id="zphgfb9" n="5">
+                              <mRest xml:id="a1giy7e0" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="b1k0o6d" right="end" n="32">
+                        <staff xml:id="k8vkwea" n="1">
+                           <layer xml:id="m1m9nc96" n="1">
+                              <mRest xml:id="nvrz5bo" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="lu78aol" n="2">
+                           <layer xml:id="oc1n7vg" n="5">
+                              <mRest xml:id="p1rigb8x" />
+                           </layer>
+                        </staff>
+                     </measure>
+                  </section>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
