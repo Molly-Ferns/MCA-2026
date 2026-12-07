@@ -5,13 +5,18 @@
    <meiHead xml:id="m1e3c122">
       <fileDesc xml:id="fg5dvhm">
          <titleStmt xml:id="th0kcxu">
-            <title>Untitled score</title>
+            <title>Eleanor Rigby</title>
             <respStmt>
-               <persName role="composer">Composer / arranger</persName>
+               <persName role="composer">John Lennon, Paul McCartney</persName>
+            </respStmt>
+            <respStmt>
+               <persName role="lyricist">John Lennon, Paul McCartney</persName>
             </respStmt>
          </titleStmt>
          <pubStmt xml:id="pd2z4sx">
             <date isodate="2026-12-06" type="encoding-date">2026-12-06</date>
+              <publisher>Sony Music</publisher>
+             <date>1966</date>
          </pubStmt>
       </fileDesc>
       <encodingDesc xml:id="ecrpmkt">
@@ -30,12 +35,8 @@
                <scoreDef xml:id="x151535t">
                   <pgHead xml:id="c18vwvsz" func="first">
                      <rend xml:id="a1o9psj1" halign="center" valign="top">Eleanor Rigby</rend>
-                     <rend xml:id="duduqmq" halign="right" valign="bottom">John Lennon</rend>
+                     <rend xml:id="duduqmq" halign="right" valign="bottom">The Beatles</rend>
                   </pgHead>
-                  <pgFoot xml:id="h1poimd">
-                     <rend xml:id="fyxuhk8">Paul McCartney</rend>
-                     <rend xml:id="i4rn7kp">Original transcription by Hal Leanord on MuseScore</rend>
-                  </pgFoot>
                   <staffGrp xml:id="k1yatoom">
                      <staffGrp xml:id="P1" bar.thru="true">
                         <grpSym xml:id="h1gpp096" symbol="brace" />
