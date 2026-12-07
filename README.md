@@ -79,7 +79,6 @@ Certain aspects of Muse Score went well, as typing on a keyboard would immediate
 Further, the score i chose to base mine from, while simple, also made different choices with the melody or clef which other may work with. While a challenge, it allowed me to get used to transcribing note by note and accurately, rather than just transcribing what would seem right. 
 </details>
 
-
 <details>
 <summary>Week 3</summary>
 <b>Group Activity</b>
@@ -460,6 +459,5 @@ Compared to the original score:
 This was obviously different from what the original score was. We had checked that each step was done correctly and was given this same output 3 times. The polyphonic transcription may not have been as accurate as this was done with three separate notation lines, however regardless there was only one audio file being worked with in Sonic Visualiser. Most pitches and length of notes was wrong (or ommited), and any notes added took away from the original key, which was also changed. The separation of parts (and part names) was also removed. At the very least, the number of bars and audio duration were the same.
 
 <b>Individual Lab</b>
-
 
 </details>
