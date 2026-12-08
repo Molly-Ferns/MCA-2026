@@ -1,1 +1,87 @@
+<b>Group Activity</b>
+We started this task by downloading and opening Sonic Visualiser,  then visited the Free Music Archive to find a track to drop into sonic visualiser. We chose "Zion" (SalmonLikeAFish) (CC BY-NC-SA)
+
+<img width="461" height="251" alt="Screenshot 2026-12-07 223305" src="https://github.com/user-attachments/assets/44bc1072-70ed-4de6-85b3-cec0060c0ea4" />
+
+<img width="486" height="259" alt="Screenshot 2026-12-07 223321" src="https://github.com/user-attachments/assets/1239046c-299d-41ef-acc8-13d479abec0e" />
+
+"Review and discuss what aspects of the music you focus on when listening to music in general (e.g. instrumentation, tempo, pitch/key, melody, lyrics etc). Is there consensus within the group? How long would it take you to manually annotate the track with this information, labelling all of the beats, key changes, instrumentation changes, lyrics, etc?"
+
+The first thing my group noticed was the calm and happy tone of the song – instruments like xylophones and soft synths making the music sound almost floaty. One person also mentioned that the beginning sounded as though there was no structure – while there was technically rhythm, others agreed as a steady beat only came in later in the piece. There was no lyrics, but the instrumentation was varied, with other instruments such as acoustic guitars and bells being added towards the middle and end. The key was in C major and often didn't change from that chord. Our group predicted that if we were to put this thorugh jsymbolic analysis, the most common pitch would also undoubtedly be C.
+
+"Consider archived recordings available in a historical archive, public library or online streaming service/music archive. What aspects would you choose to extract in this case to enable presentation, search and/or navigation? Discuss how feasible it is to go through all the recordings in, for example, a library or the Free Music Archive and manually annotate each recording with the metadata you have identified."
+
+ TASK 2
+For the second task we opened the provided WAV file into sonic visualiser: 
+
+<img width="723" height="382" alt="Screenshot 2026-12-07 223457" src="https://github.com/user-attachments/assets/0666061f-c4dc-4ee1-9b95-0f14455024bf" />
+
+<img width="726" height="271" alt="Screenshot 2026-12-07 223508" src="https://github.com/user-attachments/assets/f76d827d-e90b-46a4-82d3-0c53a647e213" />
+
+This is what the audio looked like with spectrogram presentation: 
+
+<img width="603" height="426" alt="Screenshot 2026-12-07 223538" src="https://github.com/user-attachments/assets/deadb8b8-decf-4785-82b8-185ace0cf9c2" />
+This way of presenting audio makes it easier to see the difference in instruments playing the same notes – with different colours representing different timbres, which a normal audio file representation of course is less likely to do. This way also makes it easier to analyse changes in volume more. As you can see in the screenshot, lower volumes are still shown with degrading colours rather than simply less pixels or frequency, allowing for a more nuanced understanding of how the audio trails off. 
+
+Next, we extracted the MFCC's (Mel Frequency Cepstral Coefficient) through sonic visualiser, giving this result: 
+
+<img width="302" height="422" alt="Screenshot 2026-12-07 223612" src="https://github.com/user-attachments/assets/86623569-41cf-4090-9d7d-36962445c199" />
+In this view, it is much easier to decipher separate instruments by colour – for example, the green line on the bottom corresponds with the low synth in this audio – the beat visible on which parts are lighter. While the spectrogram still shows differences between instruments, this visualisation gives a much more exact presentation and is easier to read. 
+
+Still using Sonic Visualiser, we extracted a chromogram to analyse alongside other visualisations: 
+
+<img width="320" height="418" alt="Screenshot 2026-12-07 223639" src="https://github.com/user-attachments/assets/e75994b5-e2eb-4118-a4e0-c7497f920ca9" />
+
+This chromogram, used to inspect octave-invariant patterns, accurately depicts what notes are being played, and gives insight into the relationship between the piece and its key. The most common pitch seen here is A, which makes sense as the piece itself is in the key of A minor. Overall, these visualisations give a very varied account of the piece's details, implying the rhythm, pitches, volume, and intensity of the piece. 
+
+Finally, I saved the MFCC and chronogram as a raw csv file, meaning it can also be analysed through a text editor. These were the results; 
+
+<img width="604" height="378" alt="Screenshot 2026-12-07 223714" src="https://github.com/user-attachments/assets/c62dd947-8728-4204-b6d6-d607fefc9c0b" />
+<img width="609" height="373" alt="Screenshot 2026-12-07 223727" src="https://github.com/user-attachments/assets/fed4122f-49c8-45e0-8435-f7c605f592b7" />
+
+
+<b>Individual Activity</b>
+For this task, I gathered three pieces from the Free Music Archive: 
+
+-  "The Epic" by DanaMusic 
+
+-  "Upside Crown" by LAZYSALON 
+
+-  "Small song" by Squire Tuck 
+
+I then loaded each track and generated a spectogram, MFCC, and chronogram for each. The results are below:
+
+
+<img width="280" height="386" alt="Screenshot 2026-12-07 223815" src="https://github.com/user-attachments/assets/f7d5d378-8e56-4be3-b42a-2a6d527af979" />
+<img width="304" height="395" alt="Screenshot 2026-12-07 223824" src="https://github.com/user-attachments/assets/da4e071e-192b-478b-8563-5e20d1dd2e62" />
+
+<img width="280" height="402" alt="Screenshot 2026-12-07 223840" src="https://github.com/user-attachments/assets/6c8bb905-eeab-469d-b1e6-91fe59b8ec0d" />
+I then saved each visualisation file into a raw csv file: 
+
+<img width="319" height="288" alt="Screenshot 2026-12-07 223859" src="https://github.com/user-attachments/assets/a6e1b15a-57f4-41bc-918a-ce750ee00726" />
+
+Task 2 
+Histogram Analysis Using Juypter Notebook 
+
+<details>
+<summary>The Epic</summary>
+<img width="312" height="401" alt="Screenshot 2026-12-07 224249" src="https://github.com/user-attachments/assets/1c624c1f-4673-469d-bc2d-140f0e03f113" />
+<img width="352" height="394" alt="Screenshot 2026-12-07 224343" src="https://github.com/user-attachments/assets/f5930800-4d89-4d52-95dc-5a1f74d93cce" />
+<img width="363" height="395" alt="Screenshot 2026-12-07 224307" src="https://github.com/user-attachments/assets/3df6750a-d66c-474e-b1fd-68eb7841eda6" />
+</details>
+
+<details>
+<summary>Upside Crown</summary>
+<img width="293" height="400" alt="Screenshot 2026-12-07 224403" src="https://github.com/user-attachments/assets/9e2ff140-17d9-488d-9499-9d4860723a38" />
+<img width="311" height="392" alt="Screenshot 2026-12-07 224420" src="https://github.com/user-attachments/assets/0a6bcb2d-77df-4415-9316-469bfcdd29b2" />
+<img width="345" height="403" alt="Screenshot 2026-12-07 224438" src="https://github.com/user-attachments/assets/ff111c65-3b66-4e72-aae9-52f71f64a462" />
+</details>
+
+<details>
+<summary>Small song</summary>
+<img width="332" height="391" alt="Screenshot 2026-12-07 224115" src="https://github.com/user-attachments/assets/dd283a2d-6d2a-4f12-89ef-28e78396644f" />
+<img width="324" height="402" alt="Screenshot 2026-12-07 224044" src="https://github.com/user-attachments/assets/3320322a-5484-4c9d-a572-4a59c72bc707" />
+<img width="305" height="391" alt="Screenshot 2026-12-07 224205" src="https://github.com/user-attachments/assets/637c8887-d511-45c6-b1e8-9bf9ee4d6b2f" />
+</details>
+ Within all piece's groups of histograms, there are small but noticeable discrepancies within certain features. For example, in all cases, feature 0 shows less data within the MFCC, but the chronogram picks up more data in reference to the other feature's sizes. However, each individual piece generated very different MFCC's and chronograms. Small Song, accurate to its name, generated less data or what appeared to be a smaller peak amongst all features in visualisations. On the contrary Upside Crown generated what appeared to be larger peaks and fuller sets of data amongst visualisations
 
