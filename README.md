@@ -44,20 +44,20 @@ I identified my portfolio's theme to be Eleanor Rigby, by The Beatles. I chose t
 
 <b>Group Lab</b>
 
-"What information in the PDF did you leave out, and why?"
+<p>"What information in the PDF did you leave out, and why?"</p>
 We left out different markings on crotchet notes – some were square, some were circular, and some were other shapes. We left this out of our score, as we weren't sure what it could mean, and seemed to be unavailable to add through Muse Score. 
 
  
-"Where did you have to interpret or guess, for example an unclear symbol, a missing marking or an unfamiliar convention?"
+<p>"Where did you have to interpret or guess, for example an unclear symbol, a missing marking or an unfamiliar convention?"</p>
 As well as the crotchet symbols, our group were unsure about how certain markings like the key and the clef should be presented. We interpreted these through the PDF, using it to inform us as we went. 
 
 
-"Where does your score's playback differ from the recording? Is that information missing from the notation itself, or from what the software does with it?"
+<p>"Where does your score's playback differ from the recording? Is that information missing from the notation itself, or from what the software does with it?"</p>
 The score did not differ in notes or pitches of the voices we added, however our score was lacking in detail where we couldn't use Muse Score to replicate – such as changing note shapes. 
 
  
 
-"If IMSLP has a MusicXML file for your piece, open it in MuseScore. How does someone else's encoding of the same piece differ from yours?" 
+<p>"If IMSLP has a MusicXML file for your piece, open it in MuseScore. How does someone else's encoding of the same piece differ from yours?"</p>
 There was no IMSLP XML file this time, unfortunately. 
 
 <img width="623" height="291" alt="uh" src="https://github.com/user-attachments/assets/8397645d-02fa-4d14-b760-0b1504b9e4fc" />
@@ -450,6 +450,51 @@ Similarities within the tracks given were seen within:
 
 2 and 3 – these were both classical pieces, slow and abstract with piano being main components within each of them. 
 
+Within the Jupyter notebook, we were instructed to plot the features for one track. These were the results for track 0:
+
+<img width="731" height="416" alt="Screenshot 2026-12-08 085404" src="https://github.com/user-attachments/assets/1bfde122-7509-45c7-86f9-43eeb4d096c5" />
+
+<img width="784" height="237" alt="Screenshot 2026-12-08 085455" src="https://github.com/user-attachments/assets/4f26638e-06dc-4122-843a-383d6ee5a350" />
+
+These were the results for each track:
+
+<img width="538" height="670" alt="Screenshot 2026-12-08 085538" src="https://github.com/user-attachments/assets/d90c24c0-bffd-4058-bd4e-c2549af64015" />
+
+<p>Questions:</p>
+
+"Do all songs have the same duration?"
+
+No, most songs have a different duration. Similar ones include:
+<li>0, 7, and 8 - around 3500 depictions of notes</li>
+<li>2, and 6 - around 2000</li>
+<li>1 and 5 - around 7000</li>
+
+"Are there noticeable patterns?"
+
+Within tracks 5 and 9, there is a noticeable abundance of the note C-D, and an abundance of C only within 0 and 6. Slower or quieter tracks such as 0 and 1 have a noticeably darker result, whereas louder pieces such as 5 and 6 are much more colourful. Within tracks 4, 7, and 8, you can see a difference of shade which indicates a different section of the piece. For example, you can see that the 1st and 3rd section of track 5 is more prevalant in D (the keys root note), whereas the second section is darker and seems to lack as much volume within any pitch.
+Below, I used Jupyter notebook to plot a simpler representation of each tracks' mean chroma features:
+
+<img width="514" height="686" alt="Screenshot 2026-12-08 090701" src="https://github.com/user-attachments/assets/c90658ee-efa3-4e21-9d37-b89017e9dfd3" />
+
+"Is it easier to describe the difference between tracks with this representation compared to e.g. a spectrogram?"
+
+This representation is easier to understand as it is a by concrete numerical value, rather than colour, which gives more nuanced visualised results. This way, we could see the similarities between track 0 and 5 more, as their note patterns suggest they have not only a similar or the same key, but a similar structure too. One similarity we didn't spot before this was between tracks 4 and 6 - which turned out to have the same root note E. Their plots here are much more similar than the last, as the shape was far clearer.
+
+Next, we visualised our tracks in reference to the pitches C and A, by genre;
+
+<img width="458" height="388" alt="Screenshot 2026-12-08 091240" src="https://github.com/user-attachments/assets/9513c3e8-a846-46ff-ad72-a23b4c81affa" />
+
+This plot shows the songs in a 2D space. To measure distance between two songs here, one could go by the occurrence of a pitch, where on track with 0.2 occurrence to C is 0.4 away from a track with 0.6 occurrence of C. After this we went on to visualise numerical distance between every piece, giving us this result:
+
+<img width="387" height="308" alt="Screenshot 2026-12-08 091602" src="https://github.com/user-attachments/assets/96de015a-5181-4f33-a165-e8343ea658f3" />
+
+Based on this graph, the most similar track to the tenth one (9) would be track 8, as this is the track with the darkest shared square on the graph, therefore the least distance. This makes sense as they are both country songs, and both share a root note of C. However, interestingly, track 6 is almost just as similar, despite being in a completely different key (e minor) and genre (rock). There is structure within the graph, as other similar tracks seem to have far less distance such as 4 and 6 (both with root note E), or 0 and 3 (same classical genre).
+
+Finally, we calculated similarity using all 12 notes, rather than just A and C:
+
+<img width="386" height="315" alt="image" src="https://github.com/user-attachments/assets/e1ea7846-8355-4725-b22f-cfa650714eb8" />
+
+The distances are very similar to the ones from the last plot, if not a bit clearer and distinct between large and small distances. The main difference is not between any of the tracks relationships, but more so that the data is fuller, so there are more differences, and the plot is altogether lighter. However as there is no indication that the relationship changes massively between tracks, a 12-pitch presentation of distances may be appropriate to get the full picture.
 
 The second task was to create a polyphonic transcription of the piece we had from weeks 2-5, using Sonic Visualiser. This was the original exported WAV file:
 
@@ -468,5 +513,22 @@ Compared to the original score:
 This was obviously different from what the original score was. We had checked that each step was done correctly and was given this same output 3 times. The polyphonic transcription may not have been as accurate as this was done with three separate notation lines, however regardless there was only one audio file being worked with in Sonic Visualiser. Most pitches and length of notes was wrong (or ommited), and any notes added took away from the original key, which was also changed. The separation of parts (and part names) was also removed. At the very least, the number of bars and audio duration were the same.
 
 <b>Individual Lab</b>
+
+For this final activity, I generated a similarity matrix based on the three pieces I worked with the week before. I extracted the chroma features in Sonic Visualiser, and then exported these as CSV files. Finally, I followed the same steps as I did in the group activity in Juypter notebook to produce these results:
+
+
+<img width="652" height="357" alt="Screenshot 2026-12-08 095115" src="https://github.com/user-attachments/assets/9c7c9d30-2269-4a4c-b9b6-f6968b156e9a" />
+
+<img width="368" height="309" alt="image" src="https://github.com/user-attachments/assets/bdee6b96-3612-4c09-89bb-b64a0f2af3f1" />
+
+These images show the similarity between a mean representation of my three tracks, and a full similarity plot of all 12 pitches between my three pieces (7 8 and 9) as well as the other original 7 tracks.
+
+Finally, for my final task, I exported a WAV of my Eleanor Rigby file and used Sonic Visualiser to create a polyphonic transcription. This was the tracks inside of Sonic Visualiser:
+
+<img width="929" height="454" alt="Screenshot 2026-12-08 095635" src="https://github.com/user-attachments/assets/e22fc82c-61e0-438f-9dc0-49ca1dfa9d97" />
+
+After putting this transcription back into Muse Score, the final result is below. Much like the group transcription, the result is much different from the intended piece. However, unlike the other transcription, this one has kept the melody of the original tune and created something that does at the very least sound harmonic to original key, E, despite this transcription now implying Eb major. Information in this transcription has not been lost, per say, but much more has been added, which has turned it into a completely different piece. Overall this shows how many different possibilities there are for one set of notes or pitches, as something so simple could create two entirely different pieces from separate approaches. 
+
+<img width="668" height="858" alt="Screenshot 2026-12-08 094256" src="https://github.com/user-attachments/assets/6230da81-0edc-48ae-893e-7a0a3c842914" />
 
 </details>
