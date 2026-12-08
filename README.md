@@ -1,6 +1,10 @@
 
-# MCA-26 Portfolio - Eleanor Rigby
+# MCA-26 Portfolio - 2897544
 <!-- Version 1.0 -->
+
+<h2>Welcome to my portfolio!</h2>
+
+<p>Below, you'll find a dropdown menu for each weeks tasks. Please be aware that, on some devices, the menu for weeks 4 and above may not show up until you have opened earlier weeks. Apologies for the inconvenience.</p>
 
 <details>
 <summary>Week 1</summary>
