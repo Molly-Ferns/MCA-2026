@@ -1,68 +1,63 @@
 <b>Group Activity</b>
 
-This week, we created an XML and MEI file based on out transcription from last week. This is our findings from the xml file:
+<p></p>This week, we created an XML and MEI file based on out transcription from last week. This is our findings from the xml file:
 
 <img width="388" height="282" alt="Screenshot 2026-12-07 214756" src="https://github.com/user-attachments/assets/4cb30e27-10ca-48a5-9e4d-9fe64443010a" />
 
-The <time> attribute is used to determine the number of beats in a bar, and the attributes <sound tempo> and <per-minute> are used to determine the speed of the bars and notes. These attributes are amongst the start of the page code, which then informs other code regarding pitches used and note lengths. 
+<p>The <time> attribute is used to determine the number of beats in a bar, and the attributes <sound tempo> and <per-minute> are used to determine the speed of the bars and notes. These attributes are amongst the start of the page code, which then informs other code regarding pitches used and note lengths.</p>
 
  <img width="257" height="269" alt="image" src="https://github.com/user-attachments/assets/0b9cfae8-ebc7-4063-b867-a9ac909a12b9" />
 
-This screenshot shows the code used for notes within the score itself. For each new note, there is a different <note> attribute assigned to it.  The pitch is assigned through <step> (i.e. F, G, C, etc), which is then specified more through <octave> and <duration> 
+<p>This screenshot shows the code used for notes within the score itself. For each new note, there is a different <note> attribute assigned to it.  The pitch is assigned through <step> (i.e. F, G, C, etc), which is then specified more through <octave> and <duration></p>
 
 <img width="220" height="264" alt="Screenshot 2026-12-07 214833" src="https://github.com/user-attachments/assets/b8bb4636-09fa-4497-8652-6baf33c64da0" />
 
-There also code specifications for instruments or parts of a score, labelled by names (i.e. soprano, alto), and corresponding midi specifications assigned here too.  
+<p>There also code specifications for instruments or parts of a score, labelled by names (i.e. soprano, alto), and corresponding midi specifications assigned here too.</p>
 
  
-"Is there data that is excluded from this encoding standard?"
-While certain notation information is included, such as clefs, keys, tempo, and note pitches, the data also excludes duration of the score itself (number or bars in total), total pitches, and any musical terminology within the code. The main lacking area, then, is quantitative analysis of the midi file. However, this is to be expected, as this code is not usually derived for purposes of analysis. 
+<p>"Is there data that is excluded from this encoding standard?" - While certain notation information is included, such as clefs, keys, tempo, and note pitches, the data also excludes duration of the score itself (number or bars in total), total pitches, and any musical terminology within the code. The main lacking area, then, is quantitative analysis of the midi file. However, this is to be expected, as this code is not usually derived for purposes of analysis.</p>
 
-"What are potential strengths and weaknesses of this approach?"
-This approach is quantitatively straightforward and allows for easy analysis of a MIDI files main attributes such as tempo, time signature, key, and notes used. However, using this data for external purposes may be difficult due to a lack in further analysis of this code, meaning other approaches may be more suitable when dissecting pitches, intervals, or patterns. 
+<p>"What are potential strengths and weaknesses of this approach?" - This approach is quantitatively straightforward and allows for easy analysis of a MIDI files main attributes such as tempo, time signature, key, and notes used. However, using this data for external purposes may be difficult due to a lack in further analysis of this code, meaning other approaches may be more suitable when dissecting pitches, intervals, or patterns.</p>
 
-<u>Task 2</u>
-This MIDI file was then converted to an MEI file using MEI-friend, which looks like this: 
+<p>This MIDI file was then converted to an MEI file using MEI-friend, which looks like this:</p>
 
 <img width="613" height="299" alt="Screenshot 2026-12-07 214954" src="https://github.com/user-attachments/assets/632901f2-1f15-4efd-b70f-820d308f3a07" />
-Changing the pitch or encoding of this file leads to the score on the left being changed at the same time. For example, the first note on the bottom clef was originally on a lower second octave: 
+<p>Changing the pitch or encoding of this file leads to the score on the left being changed at the same time. For example, the first note on the bottom clef was originally on a lower second octave:</p>
 
 <img width="239" height="106" alt="Screenshot 2026-12-07 215040" src="https://github.com/user-attachments/assets/fa371797-3696-469c-ae31-8818aed69064" />
 
-After changing the code to up the octave, the score itself changed with it, leaving this as the new note.
+<p>After changing the code to up the octave, the score itself changed with it, leaving this as the new note.</p>
 
 <img width="230" height="153" alt="Screenshot 2026-12-07 215104" src="https://github.com/user-attachments/assets/0199f503-c509-43c0-88d9-4e8d324f8a06" />
 
-Changing other parts of the code such as the instrument6/voice titles will also change the notated version of the file. For example, I edited the attribution of the part name "Soprano":
+<p>Changing other parts of the code such as the instrument6/voice titles will also change the notated version of the file. For example, I edited the attribution of the part name "Soprano":</p>
 
 <img width="375" height="217" alt="Screenshot 2026-12-07 215125" src="https://github.com/user-attachments/assets/bfb1e9bc-e1a7-4d82-a7aa-b7fb51fbee2f" />
 
-"How are pitch, rhythm, and time represented in the MEI file?"
-Pitch is represented through the oct and pname attributes – oct reffering to octave, and pname referring to the pitch name of that note (A-G). The key signature is encoded within and by each staff, with sig referring to the number of sharp or flat icons (# or b) in the key signature.
+<p>"How are pitch, rhythm, and time represented in the MEI file?" - Pitch is represented through the oct and pname attributes – oct reffering to octave, and pname referring to the pitch name of that note (A-G). The key signature is encoded within and by each staff, with sig referring to the number of sharp or flat icons (# or b) in the key signature.</p>
 
 <img width="369" height="102" alt="Screenshot 2026-12-07 215200" src="https://github.com/user-attachments/assets/95e9d1e0-c242-4941-983c-1ae5fdd9e635" />
 
-Time in notes are represented through duration (dur=4 referring to a crotchet note, and dur=8 referring to an eighth note). Tempo also has its own attribute before any notes are coded in, the number itself being set at the end. 
+<p>Time in notes are represented through duration (dur=4 referring to a crotchet note, and dur=8 referring to an eighth note). Tempo also has its own attribute before any notes are coded in, the number itself being set at the end.</p>
 
 <img width="660" height="110" alt="Screenshot 2026-12-07 215317" src="https://github.com/user-attachments/assets/176ec358-bc2e-452b-b56e-92a1ed3514b1" />
 
-Rhythm is presented by each clef, the attribute "count" referring to how many beats in a bar there are. Changing this results in the time signature of a specific clef to change (i.e. from ¾ to 2/4, by changing count from 3 to 2, or from 4/4 to 4/6 by changing the unit from 4 to 6).
+<p>Rhythm is presented by each clef, the attribute "count" referring to how many beats in a bar there are. Changing this results in the time signature of a specific clef to change (i.e. from ¾ to 2/4, by changing count from 3 to 2, or from 4/4 to 4/6 by changing the unit from 4 to 6).</p>
 
 <img width="417" height="36" alt="Screenshot 2026-12-07 215337" src="https://github.com/user-attachments/assets/ef3013ac-8b9d-4ad3-a61e-42a92aaff98c" />
 
-"Is there data that is excluded from this encoding standard? Potential strengths and weaknesses of this approach?"
-Based on the information given to MEI, this encoding standard does not seem to exclude any pivotal points of data from its code. Important text such as titles and author is also easily addable through text inputs and positioning, similar to how the tempo of the music was positioned in the code. The main strength of this encoding standard is that it is available to edit with the final score viewable on the other side. By doing this you can see in real time how your code effects the finished notation and use the notation to direct you to a specific line of code. For the purpose of analysis, however, other encoding standards may be more helpful to understand patterns in pitch or melody consistency, or terminology regarding attributes in the code (i.e. tempo 120 could also be encoded as 'moderato' tempo'. 
+<p>"Is there data that is excluded from this encoding standard? Potential strengths and weaknesses of this approach?" - Based on the information given to MEI, this encoding standard does not seem to exclude any pivotal points of data from its code. Important text such as titles and author is also easily addable through text inputs and positioning, similar to how the tempo of the music was positioned in the code. The main strength of this encoding standard is that it is available to edit with the final score viewable on the other side. By doing this you can see in real time how your code effects the finished notation and use the notation to direct you to a specific line of code. For the purpose of analysis, however, other encoding standards may be more helpful to understand patterns in pitch or melody consistency, or terminology regarding attributes in the code (i.e. tempo 120 could also be encoded as 'moderato' tempo'.</p>
 
 <b>Individual Activity</b>
 
-For this task, I extracted an XML file from my Muse Score rendition of Eleanor Rigby. I then took this XML file and converted it into MEI (same format as this weeks group task), using Verivo. I then put this file into my GitHub portfolio: 
+<p>For this task, I extracted an XML file from my Muse Score rendition of Eleanor Rigby. I then took this XML file and converted it into MEI (same format as this weeks group task), using Verivo. I then put this file into my GitHub portfolio:</p>
 
 <img width="595" height="70" alt="Screenshot 2026-12-07 215423" src="https://github.com/user-attachments/assets/2f4c7c9f-4dd5-43f7-87a5-ef65297113ae" />
 
-Using the portfolio's imbedded verivo.html, I embedded my mei file into the example file on page 43: 
+<p>Using the portfolio's imbedded verivo.html, I embedded my mei file into the example file on page 43:</p>
 
 <img width="277" height="275" alt="Screenshot 2026-12-07 215443" src="https://github.com/user-attachments/assets/ffd145a5-fd2e-415e-b75a-b5dfb86f2a47" />
 
-Finally, I opened this file to find that my score had become available through verivo on GitHub.
+<p>Finally, I opened this file to find that my score had become available through verivo on GitHub.</p>
 
 <img width="682" height="281" alt="Screenshot 2026-12-07 215502" src="https://github.com/user-attachments/assets/91d6f5d9-9b9c-4a19-bd4e-c3e37e519927" />
