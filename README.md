@@ -4,6 +4,19 @@
 
 <h2>Welcome to my portfolio!</h2>
 
+## Table of Contents
+
+1. [Week 1 - Basics of Music Data](week1.html)
+2. [Week 2- Music as Notation](week2.html)
+3. [Week 3 - Encoding Basics for Notation](week3.html)
+4. [Week 4 - Computational Analytics of Notated Music](week4.html)
+5. [Week 5 - Standards in Curation](week5.html)
+7. [Week 7 - Challenges to Music Curation](week7.html)
+8. [Week 8 - Music as Sound](week8.html)
+9. [Week 9 - Analysing and Extracting Data from Audio](week9.html)
+10.[Week 10 - Audio Similarity and Transcription](week10.html)
+
+
 <p>Below, you'll find a dropdown menu for each weeks tasks. Please be aware that, on some devices, the menu for weeks 4 and above may not show up until you have opened earlier weeks. Apologies for the inconvenience.</p>
 
 <details>
