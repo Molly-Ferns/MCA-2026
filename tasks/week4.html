@@ -1,1 +1,38 @@
+<b>Group Activity</b>
 
+After running our midi file through j symbolic, we converted it into an XML file which we then opened it in excel.
+
+<img width="689" height="62" alt="Screenshot 2026-12-07 215701" src="https://github.com/user-attachments/assets/e1c9a119-1c2f-4ac0-ba53-2fa0fb7abd42" />
+
+The variables we analysed are: 
+
+Pitch Class Histogram, Number of Pitches, Number of Pitch Classes, Range, Strong Tonal Centres, Mean Pitch, Mean Pitch Class, Most Common Pitch, Most Common Pitch Class, Interval Between Most Prevalent Pitches, Pitch Variability, and Most Common Melodic Interval. 
+
+<img width="730" height="268" alt="Screenshot 2026-12-07 215723" src="https://github.com/user-attachments/assets/a9fb258b-2d06-479d-9a25-a759d2a2ed7e" />
+
+Pitch is presented thorugh multiple subcategories, such as pitch class histograms (were histogram 0 refers to the pitch C, 1 for C sharp, and so on). You can find also possibly find the key thorugh most common pitch (on a 0-88 scale by note) and most common pitch class (on a scale of 0-11). Further, you can find a pattern between pitches by looking at most common melodic intervals or intervals between prevalent pitches. One benefit of using this encoding standard is that it allows those with less music experience to still understand how pitch works and how to analyse a piece digitally.
+  
+<b>Individual Activity</b>
+I started by running my midi file through Jsymbolic, extracting an excel sheet of data regarding the pieces range, mean pitch, most common pitch class, last pitch, last pitch class, and most common rhythmic value.  
+<img width="676" height="71" alt="Screenshot 2026-12-07 220943" src="https://github.com/user-attachments/assets/092b7a3e-386d-4706-bb1d-307cc952f8c6" />
+
+This tells me that they key of the piece is likely in E, as this is what the most common pitch class is (4), and that most notes only lasted for a half a beat (0.5), meaning it was at the very least not a slow-moving piece. The mean pitch, 69, would refer to the pitch Ab, which also sits inside of the E major scale. 
+
+I then used the instructions provided to install music21 on the lab machine:
+
+<img width="688" height="388" alt="Screenshot 2026-12-07 221002" src="https://github.com/user-attachments/assets/231ec09b-4b75-4a3f-83ed-918f50fbbb7c" />
+
+<img width="687" height="85" alt="Screenshot 2026-12-07 221013" src="https://github.com/user-attachments/assets/b7a967f3-9a6d-4db0-88ad-b80e1666b657" />
+I then opened the Jupyter notebook dropping the xml of my theme piece and the introtomusic21.ipynb into the file group.
+
+<img width="678" height="398" alt="Screenshot 2026-12-07 221046" src="https://github.com/user-attachments/assets/6475181d-6c43-42b9-bbe5-4dd7f574321a" />
+Finally, this allowed me to start working within the intended Jupyter notebook:
+<img width="674" height="350" alt="Screenshot 2026-12-07 221108" src="https://github.com/user-attachments/assets/296e84ff-6ab2-4076-9dac-db56676ebca4" />
+
+Going through the notebook, I learned to create a histogram, scatter plot, and piano roll of pitches within my xml file:
+
+<img width="853" height="525" alt="Screenshot 2026-12-07 231612" src="https://github.com/user-attachments/assets/44339ae1-e2b1-4b14-8521-e123319a226c" />
+<img width="546" height="546" alt="Screenshot 2026-12-07 231752" src="https://github.com/user-attachments/assets/053353bb-218d-4c1b-aedb-b00b1ebccec3" />
+<img width="569" height="543" alt="Screenshot 2026-12-07 231706" src="https://github.com/user-attachments/assets/da5e8b82-6715-4f99-aa33-031cc3f180ed" />
+
+The piano roll and scatter plot of pitches allowed me to see the piece quantitively, as each pitch as treated as the same variable as the last, therefore making it easier to decipher sharp and flat pitches in particular, as they usually have their own sign. The histogram allowed me to see that the range of the transcription may have been smaller than realised, as the graph only depicts a change between two octaves. 
